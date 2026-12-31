@@ -38,3 +38,7 @@ streamlit run InsightLearn.py
 ## 另一个入口
 
 [main.py](main.py) 是早期的 PDF 问答实验，使用独立的向量检索依赖与配置。上述安装与离线测试只覆盖 `InsightLearn.py` 翻译流程。
+
+---
+
+[Project map · 项目地图](https://github.com/chenhuiyu/chenhuiyu.github.io#项目地图--project-map) · [Polish English prose](https://github.com/chenhuiyu/LinguaShine)
